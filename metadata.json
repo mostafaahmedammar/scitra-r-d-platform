@@ -1,0 +1,8 @@
+{
+  "name": "Scitra R&D Platform",
+  "description": "An AI-powered R&D platform for material harmonization, formulation optimization, cost reduction, and technical problem-solving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

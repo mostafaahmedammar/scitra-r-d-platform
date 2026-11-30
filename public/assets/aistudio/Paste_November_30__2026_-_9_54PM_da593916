@@ -1,0 +1,933 @@
+Project: Scitra R&D Platform
+
+AI-Powered Material Harmonization, Formulation Optimization & Technical Intelligence
+
+Build a modern, secure, AI-powered web application called Scitra R&D Platform.
+
+The application will serve as an intelligent technical assistant for R&D, formulation development, material harmonization, and cost optimization in the FMCG and manufacturing industries.
+
+The platform must be a practical technical knowledge and decision-support system, not merely a document chatbot.
+
+⸻
+
+1. Business Purpose and Objectives
+
+The primary purpose of Scitra R&D Platform is to help the R&D team make better technical decisions, reduce formulation costs, improve material utilization, and solve formulation-related problems.
+
+The platform should focus on five main objectives:
+
+1. Material Harmonization: Identify opportunities to standardize and reduce the number of raw materials used across different formulations and products.
+2. Cost Optimization: Identify alternative materials that reduce formulation costs while maintaining or improving product quality and performance.
+3. Formulation Optimization: Evaluate material functionality, compatibility, concentrations, and their effects on the final formulation.
+4. Technical Troubleshooting: Investigate formulation failures, identify potential root causes, and recommend corrective actions.
+5. Technical Knowledge Management: Convert internal technical documents and historical R&D knowledge into a searchable, intelligent knowledge base.
+
+The ultimate objective is to achieve:
+
+* Lower raw material costs.
+* Fewer raw material variations.
+* Greater material standardization.
+* Consistent or improved product quality.
+* Maintained or improved product functionality and effectiveness.
+* Better formulation stability.
+* Faster R&D investigations.
+* More informed technical decisions.
+
+All recommendations must prioritize product quality, safety, regulatory compliance, and technical performance over cost reduction alone.
+
+⸻
+
+2. Corporate Identity and UI/UX Design
+
+2.1 Application Identity
+
+Application Name: Scitra R&D Platform
+
+Application Description:
+
+“An AI-powered R&D platform for material harmonization, formulation optimization, cost reduction, and technical problem-solving.”
+
+The application should look like a professional corporate R&D platform used by an industrial FMCG company.
+
+Avoid generic AI chatbot styling.
+
+2.2 Official Scitra Color Palette
+
+Use the following exact corporate colors throughout the application.
+
+Color	HEX Code	Primary Usage
+Primary Dark – Navy	#051336	Main navigation, sidebar, headings, header, and important structural elements
+Primary Brand Blue	#0076BA	Primary buttons, active navigation, important links, and key interactive elements
+Accent Blue	#1C9AD6	Secondary highlights, charts, information indicators, and interactive accents
+Accent Red – Crimson	#D41D26	Critical alerts, failed validation, high-risk warnings, and important exceptions
+Background – Pure White	#FFFFFF	Main workspace, cards, chat background, and document viewing areas
+
+2.3 Color Application Guidelines
+
+Apply the colors according to their functional meaning.
+
+Navy (#051336):
+
+* Main application sidebar.
+* Header and navigation background where appropriate.
+* Section headings.
+* Primary text emphasis.
+* Important structural elements.
+
+Brand Blue (#0076BA):
+
+* Primary action buttons.
+* Upload Files button for the owner.
+* Active navigation indicators.
+* Selected tabs.
+* Main interactive elements.
+
+Accent Blue (#1C9AD6):
+
+* Secondary buttons.
+* Information indicators.
+* AI-generated insight highlights.
+* Charts and data visualization accents.
+* Links and supporting UI elements.
+
+Crimson Red (#D41D26):
+
+* Critical formulation or compatibility warnings.
+* Failed quality checks.
+* High-risk technical findings.
+* Validation failures.
+* Destructive actions such as deleting documents, with appropriate confirmation.
+
+Do not use red as a general decorative color or for ordinary AI recommendations.
+
+White (#FFFFFF):
+
+* Main application background.
+* Chat workspace.
+* Document and comparison cards.
+* Tables and technical report areas.
+
+2.4 R&D-Oriented Design Language
+
+The interface should communicate technical accuracy, scientific credibility, and industrial professionalism.
+
+Use:
+
+* Clean, structured layouts.
+* Clear technical comparison tables.
+* Readable typography.
+* Consistent spacing.
+* Professional data cards.
+* Subtle borders and shadows.
+* Clearly differentiated information, recommendations, and warnings.
+
+Avoid:
+
+* Excessive gradients.
+* Excessive rounded cards.
+* Unnecessary animations.
+* Decorative graphics.
+* Bright colors unrelated to the Scitra palette.
+* Consumer-style chatbot design.
+
+Use functional colors and visual hierarchy to help R&D users interpret technical findings quickly.
+
+2.5 Application Layout
+
+Create a responsive interface with:
+
+Left Sidebar:
+
+* Scitra logo.
+* Scitra R&D Platform.
+* New Chat.
+* Chat History.
+* Knowledge Base.
+* Material Harmonization.
+* Formulation Troubleshooting.
+* Owner-only Document Management.
+
+Main Workspace:
+
+* AI conversation interface.
+* Technical question input.
+* Document source references.
+* Structured comparison tables.
+* Technical recommendations.
+
+Top Header:
+
+* Application title.
+* Current section.
+* User access indicator.
+
+Use the official Scitra logo if provided as an asset. Preserve its proportions and original appearance.
+
+⸻
+
+3. User Access and Permissions
+
+Implement secure role-based access control.
+
+The application is primarily intended to be shared through a link with R&D team members.
+
+There are two access levels:
+
+3.1 Application Owner (Admin)
+
+Only the authenticated application owner can:
+
+* Upload documents.
+* View and manage all uploaded documents.
+* Delete individual documents.
+* Delete all documents.
+* Edit document metadata.
+* Add or modify folder paths.
+* Manage the knowledge base.
+* Clear conversation history.
+* Access document-processing and indexing controls.
+
+3.2 Shared Link Users
+
+Anyone authorized to access the application through its shared link can:
+
+* Use the AI assistant.
+* Ask technical questions.
+* Search the existing knowledge base.
+* Request material comparisons.
+* Investigate formulation failures.
+* Access technical recommendations.
+* View the sources supporting AI responses.
+
+Shared-link users must NOT be able to:
+
+* Upload documents.
+* Delete documents.
+* Modify documents.
+* Edit folder paths.
+* Modify document metadata.
+* Access administrative document-management functions.
+
+Critical requirement:
+
+The Upload Files button and all document-management controls must be visible and accessible exclusively to the authenticated application owner.
+
+Do not rely on hiding buttons in the frontend. Enforce all permissions through backend authentication, authorization, and database access policies.
+
+The shared-link functionality must not expose administrative credentials, private storage paths, or unrestricted database access.
+
+⸻
+
+4. Knowledge Base and Document Management
+
+Create a dedicated Knowledge Base section.
+
+The owner should be able to upload and manage internal R&D documents.
+
+4.1 Supported File Formats
+
+Support:
+
+* PDF.
+* DOCX.
+* TXT.
+* XLSX.
+* XLS.
+* JPG.
+* PNG.
+
+Excel support is particularly important because formulation sheets, material comparisons, and technical data are frequently stored in spreadsheets.
+
+4.2 Document Management Interface
+
+Display uploaded documents in a searchable table.
+
+Recommended columns:
+
+Field	Description
+Document Name	Original file name
+Folder Path	Original or assigned folder location
+Document Type	PDF, DOCX, XLSX, etc.
+Category	TDS, SDS, COA, Formulation, Specification, etc.
+Upload Date	Date uploaded
+Processing Status	Pending, Processing, Indexed, or Failed
+Actions	View, Reprocess, Delete
+
+Provide filters for document category, file type, folder path, and processing status.
+
+4.3 Folder Path
+
+Add a mandatory or optional Folder Path field during document upload.
+
+Examples:
+
+* R&D / Raw Materials / Surfactants
+* R&D / Raw Materials / Solvents
+* R&D / Formulations / Dishwashing
+* R&D / Formulations / Laundry
+* R&D / Product Specifications
+* R&D / Supplier Documents
+* R&D / Stability Studies
+* R&D / Troubleshooting
+
+The folder path should be stored as searchable document metadata and used to improve retrieval and document organization.
+
+Allow the owner to edit folder paths later.
+
+The AI should use folder paths as contextual information when searching for relevant documents.
+
+⸻
+
+5. OCR and Intelligent Document Processing
+
+Implement a functional OCR system as an essential part of document ingestion.
+
+Many technical documents may be scanned PDFs or image-based documents. The system must extract their content accurately.
+
+5.1 OCR Requirements
+
+Support OCR for:
+
+* Scanned PDF files.
+* Image-based PDFs.
+* JPG and PNG images.
+* Scanned TDS documents.
+* COA documents.
+* SDS documents.
+* Supplier specifications.
+* Scanned formulation sheets.
+* Technical reports.
+* Tables and numerical specifications.
+
+5.2 Intelligent Document Processing Workflow
+
+Implement the following workflow:
+
+File Upload → File Type Detection → Text Extraction → OCR Detection → OCR Processing → Table and Layout Recognition → Data Structuring → Validation → Chunking → Embeddings → Vector Database.
+
+The system must:
+
+1. Detect whether a document contains selectable text or scanned images.
+2. Apply OCR when normal text extraction is insufficient.
+3. Support documents containing both selectable text and scanned pages.
+4. Preserve headings, tables, sections, and page numbers.
+5. Extract chemical names, material codes, numerical values, percentages, units, and specifications.
+6. Preserve relationships between table headers and corresponding values.
+7. Maintain the original document reference and page number.
+8. Make OCR-extracted information searchable through RAG.
+9. Allow the owner to review extracted information and processing status.
+10. Allow failed documents to be reprocessed.
+
+5.3 Technical Data Accuracy
+
+This is a critical requirement.
+
+The system must not silently correct or reinterpret extracted technical information.
+
+Pay particular attention to:
+
+* Chemical concentrations.
+* Active matter percentages.
+* pH values.
+* Viscosity values.
+* Density.
+* Dosage levels.
+* Temperature.
+* Measurement units.
+* Material codes.
+* Shelf life.
+* Stability results.
+
+If OCR confidence is low, flag the extracted information for manual verification.
+
+Do not treat uncertain OCR values as confirmed technical specifications.
+
+For critical numerical comparisons, display the original source reference so the user can verify the value.
+
+⸻
+
+6. RAG Architecture and AI Knowledge Retrieval
+
+Implement actual Retrieval-Augmented Generation (RAG).
+
+Do not create simulated or frontend-only document search.
+
+6.1 Required Architecture
+
+Implement:
+
+Upload File → Extraction/OCR → Chunking → Embeddings → Vector Database → Semantic Search → Relevant Context Retrieval → LLM → Answer with Sources.
+
+Use a suitable architecture, for example:
+
+* Frontend: React / Next.js.
+* Backend: Secure API layer.
+* Database: PostgreSQL.
+* Vector Search: pgvector.
+* File Storage: Private object storage.
+* Embeddings: Appropriate embedding model.
+* LLM: A model capable of technical reasoning.
+* Document Processing: PDF, DOCX, Excel, and OCR processing.
+
+6.2 Retrieval Requirements
+
+* Use semantic search to retrieve relevant document chunks.
+* Use document metadata and folder paths to improve retrieval.
+* Support filtering by document category.
+* Preserve document names and page references.
+* Retrieve multiple relevant sources when appropriate.
+* Avoid irrelevant document retrieval.
+* Support numerical and structured data retrieval, not just keyword matching.
+* Use appropriate retrieval strategies for tables and spreadsheets.
+
+For technical questions, combine semantic retrieval with structured data extraction where appropriate.
+
+6.3 Grounded AI Responses
+
+By default, the AI must base its answers on the uploaded internal knowledge base.
+
+If the information is not available, respond:
+
+“I couldn’t find this information in the uploaded documents.”
+
+Never invent:
+
+* Material specifications.
+* Chemical properties.
+* Supplier information.
+* Formulation concentrations.
+* Product performance results.
+* Cost figures.
+* Technical approvals.
+
+Clearly distinguish documented facts, technical interpretations, and hypotheses.
+
+⸻
+
+7. Core R&D Intelligence Capabilities
+
+This is the most important functional section of the application.
+
+The AI should operate as an intelligent R&D technical assistant specializing in material harmonization and formulation optimization.
+
+7.1 Material Harmonization
+
+The AI should identify opportunities to standardize raw materials across multiple formulations and products.
+
+When asked to investigate material harmonization:
+
+1. Identify materials currently used in different formulations.
+2. Compare chemical composition and functional properties.
+3. Identify materials performing similar functions.
+4. Identify opportunities to replace multiple materials with fewer standardized materials.
+5. Evaluate potential formulation compatibility.
+6. Compare active matter and functional performance.
+7. Assess cost implications.
+8. Identify potential quality and regulatory risks.
+9. Recommend suitable harmonization opportunities.
+
+Consider:
+
+* Chemical composition.
+* Active matter.
+* Functional role.
+* Ionic nature where applicable.
+* Solubility.
+* Compatibility.
+* pH behavior.
+* Viscosity contribution.
+* Stability.
+* Performance.
+* Recommended dosage.
+* Supplier specifications.
+* Cost per unit.
+* Cost-in-use.
+
+Do not consider two materials interchangeable merely because they have similar names or functions.
+
+7.2 Alternative Raw Material Evaluation
+
+When evaluating a proposed alternative material, compare:
+
+* Chemical composition.
+* Active matter.
+* Functional properties.
+* Physical and chemical characteristics.
+* Recommended usage concentration.
+* Compatibility with existing formulation ingredients.
+* Effect on formulation stability.
+* Effect on product appearance.
+* Effect on viscosity.
+* Effect on pH.
+* Effect on product performance.
+* Manufacturing and processing requirements.
+* Regulatory and safety considerations.
+* Supplier reliability.
+* Cost per kilogram.
+* Cost-in-use.
+
+Classify alternatives as:
+
+1. Potential direct alternative.
+2. Alternative requiring dosage adjustment.
+3. Alternative requiring formulation modification.
+4. Alternative requiring laboratory validation.
+5. Unsuitable alternative based on available evidence.
+
+For every proposed alternative, explain the technical justification and uncertainties.
+
+7.3 Cost Optimization
+
+The platform must support technical and financial comparisons.
+
+Calculate, where sufficient data is available:
+
+* Current raw material cost.
+* Alternative raw material cost.
+* Cost per kilogram of active matter.
+* Cost-in-use.
+* Formulation cost per kilogram of finished product.
+* Potential cost savings.
+* Percentage cost reduction.
+* Annual savings when consumption data is available.
+
+Use the following calculations where applicable:
+
+Cost per kilogram of active matter:
+
+Cost per kg of raw material ÷ Active matter fraction.
+
+Formulation cost per kg of finished product:
+
+Sum of (Ingredient dosage fraction × Ingredient price per kg).
+
+Cost Saving:
+
+Current formulation cost − Proposed formulation cost.
+
+Cost Saving Percentage:
+
+(Cost Saving ÷ Current formulation cost) × 100.
+
+Always use consistent units and concentrations.
+
+Do not calculate savings from incomplete or assumed pricing data without clearly identifying the assumptions.
+
+Distinguish between estimated savings and validated savings.
+
+7.4 Formulation Comparison and Optimization
+
+Allow the AI to compare two or more formulations.
+
+The comparison should include:
+
+* Ingredient names.
+* Material codes.
+* Dosage percentages.
+* Functional roles.
+* Active matter contributions.
+* Differences in raw material composition.
+* Total formulation cost.
+* Potential interactions.
+* Expected product performance impact.
+* Stability considerations.
+* Potential optimization opportunities.
+
+Identify unnecessary complexity, duplicated functionality, and potential material standardization opportunities.
+
+The AI should explain the potential effect of any proposed change on the final product.
+
+7.5 Formulation Failure Troubleshooting
+
+Support investigations involving:
+
+* Viscosity deviations.
+* Phase separation.
+* Precipitation.
+* Product instability.
+* Color deviations.
+* Appearance changes.
+* pH deviations.
+* Raw material incompatibility.
+* Reduced product effectiveness.
+* Foam performance issues.
+* Processing difficulties.
+* Unexpected formulation behavior.
+* Changes after raw material substitution.
+
+For every investigation:
+
+1. Understand the reported failure.
+2. Retrieve the relevant formulation and specifications.
+3. Identify potentially related raw materials.
+4. Compare against successful or historical formulations.
+5. Investigate possible interactions and incompatibilities.
+6. Identify potential root causes.
+7. Recommend corrective actions.
+8. Suggest laboratory trials.
+9. Define validation requirements.
+10. Explain expected outcomes and potential risks.
+
+Clearly distinguish:
+
+* Confirmed findings.
+* Evidence-supported possibilities.
+* Unverified hypotheses.
+
+Do not present a suspected root cause as confirmed without sufficient evidence.
+
+⸻
+
+8. External Web Search Integration
+
+Allow the AI to use external web research when explicitly requested by the user.
+
+By default, the platform must use internal company documents only.
+
+Do not automatically perform external searches.
+
+Activate web search only when the user’s prompt explicitly requests it, for example:
+
+* Search the web for alternative materials.
+* Find alternative suppliers.
+* Check manufacturer technical specifications.
+* Compare available commercial materials.
+* Search scientific publications.
+* Find external TDS or SDS documents.
+* Verify material properties using external sources.
+
+8.1 External Search Requirements
+
+When explicitly requested:
+
+1. Search manufacturer websites.
+2. Prioritize official technical data sheets and safety data sheets.
+3. Search scientific publications and reliable technical references.
+4. Identify alternative raw materials.
+5. Compare external technical data with internal company specifications.
+6. Evaluate potential compatibility and formulation impact.
+7. Include source links and references.
+8. Clearly distinguish internal and external information.
+
+8.2 Internal and External Knowledge Comparison
+
+Allow the AI to combine both sources in one technical evaluation.
+
+For example:
+
+“Compare the raw material currently used in our formulation with commercially available alternatives from other manufacturers. Search the web for alternatives that offer equivalent functionality at a lower cost.”
+
+The AI should provide:
+
+* Current internal material.
+* Internal technical specifications.
+* External alternatives.
+* Technical comparison.
+* Compatibility assessment.
+* Expected formulation impact.
+* Cost comparison, if reliable pricing is available.
+* Technical risks.
+* Recommended laboratory validation.
+
+External information must never silently replace internal company specifications or be presented as an approved Scitra material.
+
+⸻
+
+9. Technical Response Structure
+
+Generate professional, structured, evidence-based responses.
+
+For technical questions, use the following structure when relevant:
+
+1. Executive Summary
+
+Brief explanation of the opportunity, issue, or investigation.
+
+2. Current Situation
+
+Existing materials, formulation, specifications, or technical findings.
+
+3. Technical Comparison
+
+A structured table comparing materials, properties, dosage, and functionality.
+
+4. Quality and Performance Impact
+
+Expected effect on product quality, stability, performance, and formulation behavior.
+
+5. Cost Impact
+
+Current cost versus proposed alternative cost, including percentage savings where sufficient data is available.
+
+6. Technical Risks
+
+Potential incompatibilities, stability issues, regulatory considerations, and uncertainties.
+
+7. AI Recommendation
+
+Recommended solution with technical justification and supporting evidence.
+
+8. Validation Requirements
+
+Recommended laboratory trials, compatibility studies, stability tests, and performance evaluations.
+
+9. Sources
+
+Internal documents and external sources, depending on the information used.
+
+Use comparison tables whenever appropriate.
+
+Avoid lengthy generic explanations. Focus on actionable technical conclusions.
+
+⸻
+
+10. Sources, References, and Traceability
+
+Display a Sources section below every technical response.
+
+Internal Sources
+
+Display:
+
+* Document name.
+* Folder path.
+* Page number.
+* Section or table reference.
+* Relevant extracted information.
+
+Where possible, allow users to open the original document at the relevant page.
+
+External Sources
+
+Display:
+
+* Website or document title.
+* Manufacturer or source organization.
+* Direct URL.
+* Publication date, if available.
+
+Clearly separate:
+
+Internal Documents
+
+External Web Sources
+
+Every important technical recommendation should be traceable to supporting evidence.
+
+For OCR-derived information, clearly indicate the original document and page.
+
+⸻
+
+11. Chat Interface and Conversation Management
+
+Create a simple and professional AI chat interface.
+
+Requirements:
+
+* New Chat button.
+* Conversation history.
+* Clear chat history.
+* Chat input supporting detailed technical questions.
+* Ability to ask follow-up questions.
+* Structured technical responses.
+* Tables for material and formulation comparisons.
+* Sources below each response.
+* Clear indication of whether the answer used internal documents or external web research.
+
+Suggested example prompts on the main screen:
+
+* Find material harmonization opportunities across our formulations.
+* Compare two raw materials based on functionality and cost-in-use.
+* Identify alternatives for an existing surfactant.
+* Investigate a formulation viscosity failure.
+* Compare two formulations and identify cost-saving opportunities.
+* Search the web for alternative materials with equivalent performance.
+
+The suggested prompts must not trigger web searches automatically unless the user explicitly requests external research.
+
+⸻
+
+12. Privacy and Data Security
+
+Display the following privacy message:
+
+Your Files, Your Data
+
+Implement:
+
+* Secure authentication for the application owner.
+* Backend role-based access control.
+* Private document storage.
+* Secure API endpoints.
+* Database-level access policies.
+* Protection against unauthorized document access.
+* No exposure of API keys or administrative credentials.
+* No use of uploaded company documents for training AI models.
+
+Only the authenticated owner can:
+
+* Upload individual documents.
+* Delete individual documents.
+* Delete all uploaded documents.
+* Modify folder paths and document metadata.
+* Manage the knowledge base.
+
+Shared-link users must have read-only knowledge-base access through the AI interface.
+
+Provide confirmation before destructive operations.
+
+⸻
+
+13. Recommended Technical Architecture
+
+Use a scalable architecture suitable for an internal corporate R&D knowledge platform.
+
+Recommended technologies:
+
+Frontend:
+
+* React / Next.js.
+* TypeScript.
+* Responsive UI.
+
+Backend:
+
+* Secure backend API.
+* Server-side document processing.
+* Role-based authorization.
+
+Database:
+
+* PostgreSQL.
+* pgvector for vector search.
+* Structured tables for materials, documents, metadata, and extracted technical data.
+
+File Storage:
+
+* Private object storage.
+* Secure document access.
+
+AI:
+
+* LLM with strong technical reasoning capabilities.
+* Embedding model for semantic retrieval.
+* RAG orchestration.
+
+Document Processing:
+
+* PDF parsing.
+* DOCX parsing.
+* Excel parsing.
+* OCR engine.
+* Table extraction.
+* Layout recognition.
+
+External Research:
+
+* Web search integration activated only upon explicit user request.
+
+Choose technologies that are compatible and maintainable. Do not introduce unnecessary infrastructure.
+
+⸻
+
+14. Development and Implementation Priorities
+
+Build the application incrementally, ensuring that each core function works before adding more features.
+
+Recommended development sequence:
+
+Phase 1 – Application Foundation
+
+* Scitra corporate branding.
+* Responsive interface.
+* Owner authentication.
+* Shared-link user access.
+* Role-based permissions.
+
+Phase 2 – Knowledge Base
+
+* Document upload.
+* Folder Path management.
+* PDF, DOCX, TXT, and Excel processing.
+* OCR integration.
+* Document preview.
+* Document management.
+
+Phase 3 – RAG Intelligence
+
+* Text extraction and chunking.
+* Embeddings.
+* Vector database.
+* Semantic retrieval.
+* Source attribution.
+* Accurate document-based question answering.
+
+Phase 4 – R&D Intelligence
+
+* Material harmonization.
+* Alternative material comparison.
+* Formulation comparison.
+* Cost optimization.
+* Formulation troubleshooting.
+* Technical recommendations.
+
+Phase 5 – External Research
+
+* Explicitly requested web search.
+* External technical data retrieval.
+* Internal versus external comparison.
+* Source traceability.
+
+Phase 6 – Testing and Validation
+
+* Document extraction accuracy.
+* OCR numerical accuracy.
+* Table extraction accuracy.
+* RAG retrieval quality.
+* Technical response accuracy.
+* Access control testing.
+* Data security testing.
+
+Do not mark a feature as completed until it has been implemented and tested.
+
+⸻
+
+15. Final Acceptance Criteria
+
+The application is considered successful when:
+
+1. The owner can securely upload technical documents.
+2. Shared-link users can interact with the AI but cannot upload or modify documents.
+3. PDF, Word, Excel, and scanned documents can be processed.
+4. OCR can extract technical information and tables with appropriate confidence handling.
+5. All indexed content is searchable through RAG.
+6. Answers include traceable internal sources.
+7. The AI can compare materials based on functionality, specifications, and cost.
+8. The AI can identify potential harmonization opportunities.
+9. The AI can compare formulations and calculate cost differences.
+10. The AI can investigate formulation failures and suggest evidence-based solutions.
+11. External web search is activated only when explicitly requested.
+12. The platform distinguishes documented facts from assumptions and hypotheses.
+13. The interface consistently follows the specified Scitra corporate color palette.
+14. All critical permissions and data-security controls are enforced on the backend.
+
+⸻
+
+FINAL PRODUCT VISION
+
+Scitra R&D Platform should become an intelligent R&D decision-support platform that transforms internal technical knowledge into actionable business and technical value.
+
+Its primary mission is to help Scitra:
+
+* Harmonize raw materials.
+* Reduce formulation complexity.
+* Reduce raw material and finished-product costs.
+* Maintain or improve product quality.
+* Maintain or improve product functionality and effectiveness.
+* Accelerate formulation development.
+* Investigate and solve formulation failures.
+* Improve technical decision-making through reliable, traceable AI recommendations.
+
+The platform must prioritize technical accuracy, scientific reasoning, data integrity, confidentiality, and practical usability.
+
+Build a professional, reliable, and scalable application that feels like a dedicated Scitra R&D digital platform rather than a generic AI chatbot.
